@@ -3,13 +3,12 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 56;
+	objectVersion = 70;
 	objects = {
 
 /* Begin PBXBuildFile section */
 		3A448E002BC3E2DC001E7731 /* InfoViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A448DFF2BC3E2DC001E7731 /* InfoViewController.swift */; };
 		3A448E022BC3E40A001E7731 /* SearchViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A448E012BC3E40A001E7731 /* SearchViewController.swift */; };
-		3A448E042BC3E484001E7731 /* CameraViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A448E032BC3E484001E7731 /* CameraViewController.swift */; };
 		3A4934D02C257C8800D2F5AC /* ChatViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A4934CF2C257C8800D2F5AC /* ChatViewController.swift */; };
 		3A5A19342BF5DCD400A57037 /* InitialViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A5A19332BF5DCD400A57037 /* InitialViewController.swift */; };
 		3A5A193E2BF5EFB900A57037 /* libsqlite3.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = 3A5A193D2BF5EFB900A57037 /* libsqlite3.tbd */; };
@@ -22,7 +21,6 @@
 		3A5A195B2BF5F1B200A57037 /* MMCA001.png in Resources */ = {isa = PBXBuildFile; fileRef = 3A5A19562BF5F1B200A57037 /* MMCA001.png */; };
 		3A5A195C2BF5F1B200A57037 /* MMCA002.png in Resources */ = {isa = PBXBuildFile; fileRef = 3A5A19572BF5F1B200A57037 /* MMCA002.png */; };
 		3A5A195D2BF5F1B200A57037 /* MMCA003.png in Resources */ = {isa = PBXBuildFile; fileRef = 3A5A19582BF5F1B200A57037 /* MMCA003.png */; };
-		3A5F2A012C467E3E0084EA18 /* ACaptionViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A5F2A002C467E3E0084EA18 /* ACaptionViewController.swift */; };
 		3A64C2C82BC3D9F000CD31B4 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A64C2C72BC3D9F000CD31B4 /* AppDelegate.swift */; };
 		3A64C2CA2BC3D9F000CD31B4 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A64C2C92BC3D9F000CD31B4 /* SceneDelegate.swift */; };
 		3A64C2CF2BC3D9F000CD31B4 /* Base in Resources */ = {isa = PBXBuildFile; fileRef = 3A64C2CE2BC3D9F000CD31B4 /* Base */; };
@@ -30,7 +28,7 @@
 		3A64C2D42BC3D9F000CD31B4 /* Base in Resources */ = {isa = PBXBuildFile; fileRef = 3A64C2D32BC3D9F000CD31B4 /* Base */; };
 		3A9D65E82C12EA33000F1995 /* ImageClassifier.mlmodel in Sources */ = {isa = PBXBuildFile; fileRef = 3A9D65E72C12EA33000F1995 /* ImageClassifier.mlmodel */; };
 		3AA8DCC52BC3E82E00A1B8CB /* HomeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AA8DCC42BC3E82E00A1B8CB /* HomeViewController.swift */; };
-		3ACB0C232C3D474400B8786D /* TextViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3ACB0C222C3D474400B8786D /* TextViewController.swift */; };
+		3AAC4E442CAE4737004963A7 /* VoiceViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AAC4E432CAE4737004963A7 /* VoiceViewController.swift */; };
 		3AD32E052C46848E00EA32BC /* ACameraViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AD32E042C46848E00EA32BC /* ACameraViewController.swift */; };
 		3AEFA4682C1C042C00AAA6F3 /* DetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AEFA4672C1C042C00AAA6F3 /* DetailViewController.swift */; };
 /* End PBXBuildFile section */
@@ -38,7 +36,6 @@
 /* Begin PBXFileReference section */
 		3A448DFF2BC3E2DC001E7731 /* InfoViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InfoViewController.swift; sourceTree = "<group>"; };
 		3A448E012BC3E40A001E7731 /* SearchViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchViewController.swift; sourceTree = "<group>"; };
-		3A448E032BC3E484001E7731 /* CameraViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraViewController.swift; sourceTree = "<group>"; };
 		3A4934CF2C257C8800D2F5AC /* ChatViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatViewController.swift; sourceTree = "<group>"; };
 		3A5A19332BF5DCD400A57037 /* InitialViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InitialViewController.swift; sourceTree = "<group>"; };
 		3A5A193D2BF5EFB900A57037 /* libsqlite3.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libsqlite3.tbd; path = usr/lib/libsqlite3.tbd; sourceTree = SDKROOT; };
@@ -58,7 +55,6 @@
 		3A5A19562BF5F1B200A57037 /* MMCA001.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = MMCA001.png; sourceTree = "<group>"; };
 		3A5A19572BF5F1B200A57037 /* MMCA002.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = MMCA002.png; sourceTree = "<group>"; };
 		3A5A19582BF5F1B200A57037 /* MMCA003.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = MMCA003.png; sourceTree = "<group>"; };
-		3A5F2A002C467E3E0084EA18 /* ACaptionViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ACaptionViewController.swift; sourceTree = "<group>"; };
 		3A64C2C42BC3D9F000CD31B4 /* MmcaVer2.0.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MmcaVer2.0.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		3A64C2C72BC3D9F000CD31B4 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		3A64C2C92BC3D9F000CD31B4 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
@@ -68,10 +64,15 @@
 		3A64C2D52BC3D9F000CD31B4 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		3A9D65E72C12EA33000F1995 /* ImageClassifier.mlmodel */ = {isa = PBXFileReference; lastKnownFileType = file.mlmodel; path = ImageClassifier.mlmodel; sourceTree = "<group>"; };
 		3AA8DCC42BC3E82E00A1B8CB /* HomeViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewController.swift; sourceTree = "<group>"; };
-		3ACB0C222C3D474400B8786D /* TextViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextViewController.swift; sourceTree = "<group>"; };
+		3AAC4E432CAE4737004963A7 /* VoiceViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceViewController.swift; sourceTree = "<group>"; };
 		3AD32E042C46848E00EA32BC /* ACameraViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ACameraViewController.swift; sourceTree = "<group>"; };
 		3AEFA4672C1C042C00AAA6F3 /* DetailViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetailViewController.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		3AAC4E3D2CAE466F004963A7 /* DataViewConrtoller */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = DataViewConrtoller; sourceTree = "<group>"; };
+		3AAC4E3E2CAE469B004963A7 /* Useless */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Useless; sourceTree = "<group>"; };
+/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		3A64C2C12BC3D9F000CD31B4 /* Frameworks */ = {
@@ -145,10 +146,12 @@
 		3A64C2C62BC3D9F000CD31B4 /* MmcaVer2.0 */ = {
 			isa = PBXGroup;
 			children = (
-				3A64C2C72BC3D9F000CD31B4 /* AppDelegate.swift */,
 				3A64C2C92BC3D9F000CD31B4 /* SceneDelegate.swift */,
+				3A64C2C72BC3D9F000CD31B4 /* AppDelegate.swift */,
 				3A702FF52BCCE5B3000D382D /* InitialViewController */,
 				3AA8DCC62BC3E83800A1B8CB /* BoxTableViewController */,
+				3AAC4E3E2CAE469B004963A7 /* Useless */,
+				3AAC4E3D2CAE466F004963A7 /* DataViewConrtoller */,
 				3A64C2CD2BC3D9F000CD31B4 /* Main.storyboard */,
 				3A64C2D02BC3D9F000CD31B4 /* Assets.xcassets */,
 				3A9D65E72C12EA33000F1995 /* ImageClassifier.mlmodel */,
@@ -172,12 +175,10 @@
 				3AA8DCC42BC3E82E00A1B8CB /* HomeViewController.swift */,
 				3A448DFF2BC3E2DC001E7731 /* InfoViewController.swift */,
 				3A448E012BC3E40A001E7731 /* SearchViewController.swift */,
-				3A448E032BC3E484001E7731 /* CameraViewController.swift */,
 				3AEFA4672C1C042C00AAA6F3 /* DetailViewController.swift */,
-				3ACB0C222C3D474400B8786D /* TextViewController.swift */,
 				3A4934CF2C257C8800D2F5AC /* ChatViewController.swift */,
-				3A5F2A002C467E3E0084EA18 /* ACaptionViewController.swift */,
 				3AD32E042C46848E00EA32BC /* ACameraViewController.swift */,
+				3AAC4E432CAE4737004963A7 /* VoiceViewController.swift */,
 			);
 			path = BoxTableViewController;
 			sourceTree = "<group>";
@@ -196,6 +197,10 @@
 			buildRules = (
 			);
 			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				3AAC4E3D2CAE466F004963A7 /* DataViewConrtoller */,
+				3AAC4E3E2CAE469B004963A7 /* Useless */,
 			);
 			name = MmcaVer2.0;
 			productName = MmcaVer2.0;
@@ -257,16 +262,14 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				3A5F2A012C467E3E0084EA18 /* ACaptionViewController.swift in Sources */,
 				3AD32E052C46848E00EA32BC /* ACameraViewController.swift in Sources */,
 				3A64C2C82BC3D9F000CD31B4 /* AppDelegate.swift in Sources */,
-				3A448E042BC3E484001E7731 /* CameraViewController.swift in Sources */,
+				3AAC4E442CAE4737004963A7 /* VoiceViewController.swift in Sources */,
 				3A448E002BC3E2DC001E7731 /* InfoViewController.swift in Sources */,
 				3A448E022BC3E40A001E7731 /* SearchViewController.swift in Sources */,
 				3A9D65E82C12EA33000F1995 /* ImageClassifier.mlmodel in Sources */,
 				3A64C2CA2BC3D9F000CD31B4 /* SceneDelegate.swift in Sources */,
 				3A5A194E2BF5F02600A57037 /* FMDatabaseAdditions.m in Sources */,
-				3ACB0C232C3D474400B8786D /* TextViewController.swift in Sources */,
 				3A5A19512BF5F02600A57037 /* FMResultSet.m in Sources */,
 				3AA8DCC52BC3E82E00A1B8CB /* HomeViewController.swift in Sources */,
 				3A5A194F2BF5F02600A57037 /* FMDatabasePool.m in Sources */,
