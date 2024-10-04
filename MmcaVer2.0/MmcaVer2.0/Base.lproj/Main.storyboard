@@ -245,7 +245,7 @@
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
                             <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="6nY-B2-qux">
-                                <rect key="frame" x="5" y="160" width="383" height="432"/>
+                                <rect key="frame" x="5" y="64" width="383" height="528"/>
                             </imageView>
                             <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="QV8-aD-pJE">
                                 <rect key="frame" x="50" y="695.66666666666663" width="54" height="41.333333333333371"/>
@@ -442,7 +442,7 @@
                     </navigationBar>
                     <nil name="viewControllers"/>
                     <connections>
-                        <segue destination="Aqa-wn-dnF" kind="relationship" relationship="rootViewController" id="Qbg-Yk-SHy"/>
+                        <segue destination="Pam-EN-glw" kind="relationship" relationship="rootViewController" id="6wG-tj-7Ax"/>
                     </connections>
                 </navigationController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="dTi-9v-wBy" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
@@ -662,11 +662,12 @@
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="JaM-0I-Ef4" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="4576.3358778625952" y="450.7042253521127"/>
+            <point key="canvasLocation" x="2181" y="-215"/>
         </scene>
         <!--Navigation Controller-->
         <scene sceneID="Esa-rB-1pV">
             <objects>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="1VQ-zV-Xmf" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
                 <navigationController automaticallyAdjustsScrollViewInsets="NO" id="DJ3-aM-QeO" sceneMemberID="viewController">
                     <toolbarItems/>
                     <navigationBar key="navigationBar" contentMode="scaleToFill" id="Vq9-Br-hgv">
@@ -674,11 +675,7 @@
                         <autoresizingMask key="autoresizingMask"/>
                     </navigationBar>
                     <nil name="viewControllers"/>
-                    <connections>
-                        <segue destination="Pam-EN-glw" kind="relationship" relationship="rootViewController" id="cye-Bt-KSZ"/>
-                    </connections>
                 </navigationController>
-                <placeholder placeholderIdentifier="IBFirstResponder" id="1VQ-zV-Xmf" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
             </objects>
             <point key="canvasLocation" x="3649.6183206106871" y="450.7042253521127"/>
         </scene>
