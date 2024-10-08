@@ -39,7 +39,7 @@
         <scene sceneID="FOo-vB-foX">
             <objects>
                 <navigationController automaticallyAdjustsScrollViewInsets="NO" id="5bz-oT-6Sm" sceneMemberID="viewController">
-                    <tabBarItem key="tabBarItem" title="홈" image="homekit" catalog="system" id="G6E-Ku-3p6"/>
+                    <tabBarItem key="tabBarItem" title="홈" image="house" catalog="system" id="G6E-Ku-3p6"/>
                     <toolbarItems/>
                     <navigationBar key="navigationBar" contentMode="scaleToFill" largeTitles="YES" id="l38-fm-5Dt">
                         <rect key="frame" x="0.0" y="59" width="393" height="96"/>
@@ -431,7 +431,7 @@
         <scene sceneID="BA9-mf-7K4">
             <objects>
                 <navigationController automaticallyAdjustsScrollViewInsets="NO" id="g6U-CZ-s6P" sceneMemberID="viewController">
-                    <tabBarItem key="tabBarItem" title="라벨 카메라" image="camera.macro.circle" catalog="system" id="vAh-pT-sfg"/>
+                    <tabBarItem key="tabBarItem" title="라벨 카메라" image="camera" catalog="system" id="vAh-pT-sfg"/>
                     <toolbarItems/>
                     <navigationBar key="navigationBar" contentMode="scaleToFill" largeTitles="YES" id="bSx-BQ-TCX">
                         <rect key="frame" x="0.0" y="59" width="393" height="96"/>
@@ -664,8 +664,8 @@
     <resources>
         <image name="LanguageButton" width="55" height="52"/>
         <image name="MMCA_H" width="1458" height="625"/>
-        <image name="camera.macro.circle" catalog="system" width="128" height="123"/>
-        <image name="homekit" catalog="system" width="128" height="104"/>
+        <image name="camera" catalog="system" width="128" height="93"/>
+        <image name="house" catalog="system" width="128" height="104"/>
         <image name="magnifyingglass" catalog="system" width="128" height="117"/>
         <image name="paintbrush.pointed" catalog="system" width="128" height="118"/>
         <image name="paintpalette" catalog="system" width="128" height="105"/>
