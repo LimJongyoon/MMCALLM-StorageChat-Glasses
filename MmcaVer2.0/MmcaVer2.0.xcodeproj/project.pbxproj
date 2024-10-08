@@ -29,6 +29,7 @@
 		3A9D65E82C12EA33000F1995 /* ImageClassifier.mlmodel in Sources */ = {isa = PBXBuildFile; fileRef = 3A9D65E72C12EA33000F1995 /* ImageClassifier.mlmodel */; };
 		3AA8DCC52BC3E82E00A1B8CB /* HomeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AA8DCC42BC3E82E00A1B8CB /* HomeViewController.swift */; };
 		3AAC4E442CAE4737004963A7 /* VoiceViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AAC4E432CAE4737004963A7 /* VoiceViewController.swift */; };
+		3AC052252CB5942B00279689 /* CamDetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AC052242CB5942B00279689 /* CamDetailViewController.swift */; };
 		3AD32E052C46848E00EA32BC /* ACameraViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AD32E042C46848E00EA32BC /* ACameraViewController.swift */; };
 		3AEFA4682C1C042C00AAA6F3 /* DetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AEFA4672C1C042C00AAA6F3 /* DetailViewController.swift */; };
 /* End PBXBuildFile section */
@@ -65,6 +66,7 @@
 		3A9D65E72C12EA33000F1995 /* ImageClassifier.mlmodel */ = {isa = PBXFileReference; lastKnownFileType = file.mlmodel; path = ImageClassifier.mlmodel; sourceTree = "<group>"; };
 		3AA8DCC42BC3E82E00A1B8CB /* HomeViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewController.swift; sourceTree = "<group>"; };
 		3AAC4E432CAE4737004963A7 /* VoiceViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceViewController.swift; sourceTree = "<group>"; };
+		3AC052242CB5942B00279689 /* CamDetailViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CamDetailViewController.swift; sourceTree = "<group>"; };
 		3AD32E042C46848E00EA32BC /* ACameraViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ACameraViewController.swift; sourceTree = "<group>"; };
 		3AEFA4672C1C042C00AAA6F3 /* DetailViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetailViewController.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -179,6 +181,7 @@
 				3A4934CF2C257C8800D2F5AC /* ChatViewController.swift */,
 				3AD32E042C46848E00EA32BC /* ACameraViewController.swift */,
 				3AAC4E432CAE4737004963A7 /* VoiceViewController.swift */,
+				3AC052242CB5942B00279689 /* CamDetailViewController.swift */,
 			);
 			path = BoxTableViewController;
 			sourceTree = "<group>";
@@ -262,6 +265,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				3AC052252CB5942B00279689 /* CamDetailViewController.swift in Sources */,
 				3AD32E052C46848E00EA32BC /* ACameraViewController.swift in Sources */,
 				3A64C2C82BC3D9F000CD31B4 /* AppDelegate.swift in Sources */,
 				3AAC4E442CAE4737004963A7 /* VoiceViewController.swift in Sources */,
