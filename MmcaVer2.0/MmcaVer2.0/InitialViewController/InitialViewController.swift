@@ -56,17 +56,40 @@ class InitialViewController: UIViewController {
         }
     
     @IBAction func Seoul(_ sender: UIButton) {
+        animateButton(sender) // 애니메이션 추가
         switchToTab(index: 0)
     }
+
     @IBAction func Guwacheon(_ sender: UIButton) {
+        animateButton(sender) // 애니메이션 추가
         switchToTab(index: 0)
     }
+
     @IBAction func deoksugoong(_ sender: UIButton) {
+        animateButton(sender) // 애니메이션 추가
         switchToTab(index: 0)
     }
+
     @IBAction func cheongju(_ sender: Any) {
+        animateButton(sender as! UIButton) // 애니메이션 추가
         switchToTab(index: 0)
     }
+
+    // 버튼 애니메이션 함수
+    private func animateButton(_ button: UIButton) {
+        // 버튼을 검정색으로 변경
+        UIView.animate(withDuration: 0.3, animations: {
+            button.backgroundColor = .black // 배경색 변경
+            button.setTitleColor(.white, for: .normal) // 텍스트 색상 변경
+        }) { _ in
+            // 애니메이션 완료 후 원래 상태로 돌아가기
+            UIView.animate(withDuration: 0.3, delay: 0.5, options: [], animations: {
+                button.backgroundColor = .clear // 원래 배경색으로 복원
+                button.setTitleColor(.black, for: .normal) // 원래 텍스트 색상으로 복원
+            }, completion: nil)
+        }
+    }
+
     
     private func switchToTab(index: Int) {
         guard let tabBarController = UIStoryboard(name: "Main", bundle: nil).instantiateViewController(withIdentifier: "MainTabBarController") as? UITabBarController else {
