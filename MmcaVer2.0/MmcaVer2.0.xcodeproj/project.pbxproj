@@ -10,6 +10,7 @@
 		3A082DA92CB6BD8500EEE895 /* S06616.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 3A082DA72CB6BD8500EEE895 /* S06616.mp3 */; };
 		3A082DAA2CB6BD8500EEE895 /* S07812.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 3A082DA82CB6BD8500EEE895 /* S07812.mp3 */; };
 		3A082DAB2CB6BD8500EEE895 /* S03569.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 3A082DA62CB6BD8500EEE895 /* S03569.mp3 */; };
+		3A082DAD2CB71C9D00EEE895 /* Homevideo.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 3A082DAC2CB71C9D00EEE895 /* Homevideo.mp4 */; };
 		3A448E002BC3E2DC001E7731 /* InfoViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A448DFF2BC3E2DC001E7731 /* InfoViewController.swift */; };
 		3A448E022BC3E40A001E7731 /* SearchViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A448E012BC3E40A001E7731 /* SearchViewController.swift */; };
 		3A4934D02C257C8800D2F5AC /* ChatViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A4934CF2C257C8800D2F5AC /* ChatViewController.swift */; };
@@ -41,6 +42,7 @@
 		3A082DA62CB6BD8500EEE895 /* S03569.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = S03569.mp3; sourceTree = "<group>"; };
 		3A082DA72CB6BD8500EEE895 /* S06616.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = S06616.mp3; sourceTree = "<group>"; };
 		3A082DA82CB6BD8500EEE895 /* S07812.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = S07812.mp3; sourceTree = "<group>"; };
+		3A082DAC2CB71C9D00EEE895 /* Homevideo.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = Homevideo.mp4; sourceTree = "<group>"; };
 		3A448DFF2BC3E2DC001E7731 /* InfoViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InfoViewController.swift; sourceTree = "<group>"; };
 		3A448E012BC3E40A001E7731 /* SearchViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchViewController.swift; sourceTree = "<group>"; };
 		3A4934CF2C257C8800D2F5AC /* ChatViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatViewController.swift; sourceTree = "<group>"; };
@@ -166,6 +168,7 @@
 				3A64C2D22BC3D9F000CD31B4 /* LaunchScreen.storyboard */,
 				3A64C2D52BC3D9F000CD31B4 /* Info.plist */,
 				3A082DA62CB6BD8500EEE895 /* S03569.mp3 */,
+				3A082DAC2CB71C9D00EEE895 /* Homevideo.mp4 */,
 				3A082DA72CB6BD8500EEE895 /* S06616.mp3 */,
 				3A082DA82CB6BD8500EEE895 /* S07812.mp3 */,
 			);
@@ -262,6 +265,7 @@
 				3A64C2D12BC3D9F000CD31B4 /* Assets.xcassets in Resources */,
 				3A5A195A2BF5F1B200A57037 /* BeaconInfo.db in Resources */,
 				3A64C2D42BC3D9F000CD31B4 /* Base in Resources */,
+				3A082DAD2CB71C9D00EEE895 /* Homevideo.mp4 in Resources */,
 				3A082DA92CB6BD8500EEE895 /* S06616.mp3 in Resources */,
 				3A082DAA2CB6BD8500EEE895 /* S07812.mp3 in Resources */,
 				3A082DAB2CB6BD8500EEE895 /* S03569.mp3 in Resources */,

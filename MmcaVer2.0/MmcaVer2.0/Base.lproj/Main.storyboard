@@ -68,57 +68,9 @@
                     <view key="view" contentMode="scaleToFill" id="P71-IH-gh5">
                         <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
-                        <subviews>
-                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Qgq-Lh-eyy">
-                                <rect key="frame" x="15" y="363.66666666666669" width="176.66666666666666" height="35"/>
-                                <state key="normal" title="Button"/>
-                                <buttonConfiguration key="configuration" style="tinted" title="내 근처 소장품 검색"/>
-                                <connections>
-                                    <action selector="infoButtonTapped:" destination="DCQ-ku-xMP" eventType="touchUpInside" id="Dfh-zu-vsn"/>
-                                </connections>
-                            </button>
-                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="gUk-Tv-2EJ">
-                                <rect key="frame" x="15" y="408.66666666666669" width="176.66666666666666" height="35"/>
-                                <state key="normal" title="Button"/>
-                                <buttonConfiguration key="configuration" style="tinted" title="라벨 카메라"/>
-                                <connections>
-                                    <action selector="cameraButtonTapped:" destination="DCQ-ku-xMP" eventType="touchUpInside" id="1Bm-vg-hzr"/>
-                                </connections>
-                            </button>
-                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="FRb-XY-4Ty">
-                                <rect key="frame" x="201.66666666666663" y="363.66666666666669" width="176.33333333333337" height="35"/>
-                                <state key="normal" title="Button"/>
-                                <buttonConfiguration key="configuration" style="tinted" title="텍스트로 소장품 검색"/>
-                                <connections>
-                                    <action selector="searchButtonTapped:" destination="DCQ-ku-xMP" eventType="touchUpInside" id="Bkc-Mv-TSz"/>
-                                </connections>
-                            </button>
-                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Qcv-Lh-so0">
-                                <rect key="frame" x="201.66666666666663" y="408.66666666666669" width="176.33333333333337" height="35"/>
-                                <state key="normal" title="Button"/>
-                                <buttonConfiguration key="configuration" style="tinted" title="미디어월 연결"/>
-                                <connections>
-                                    <action selector="mediaWallButtonTapped:" destination="DCQ-ku-xMP" eventType="touchUpInside" id="dgw-xa-vey"/>
-                                </connections>
-                            </button>
-                        </subviews>
                         <viewLayoutGuide key="safeArea" id="7ju-F1-mCq"/>
                         <color key="backgroundColor" name="Color"/>
                         <color key="tintColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
-                        <constraints>
-                            <constraint firstItem="Qcv-Lh-so0" firstAttribute="leading" secondItem="gUk-Tv-2EJ" secondAttribute="trailing" constant="10" id="0Vx-ky-1k9"/>
-                            <constraint firstItem="FRb-XY-4Ty" firstAttribute="trailing" secondItem="Qcv-Lh-so0" secondAttribute="trailing" id="3sS-jS-PdJ"/>
-                            <constraint firstItem="gUk-Tv-2EJ" firstAttribute="leading" secondItem="7ju-F1-mCq" secondAttribute="leading" constant="15" id="6ij-Fe-rlS"/>
-                            <constraint firstItem="gUk-Tv-2EJ" firstAttribute="top" secondItem="Qgq-Lh-eyy" secondAttribute="bottom" constant="10" id="L2T-zZ-16t"/>
-                            <constraint firstItem="gUk-Tv-2EJ" firstAttribute="centerY" secondItem="P71-IH-gh5" secondAttribute="centerY" id="Q8I-Ww-j2c"/>
-                            <constraint firstItem="Qcv-Lh-so0" firstAttribute="top" secondItem="FRb-XY-4Ty" secondAttribute="bottom" constant="10" id="UIb-Hh-Gtw"/>
-                            <constraint firstItem="FRb-XY-4Ty" firstAttribute="width" secondItem="Qgq-Lh-eyy" secondAttribute="width" id="e4T-6T-0FY"/>
-                            <constraint firstItem="Qcv-Lh-so0" firstAttribute="width" secondItem="gUk-Tv-2EJ" secondAttribute="width" id="feU-YK-kW7"/>
-                            <constraint firstItem="Qcv-Lh-so0" firstAttribute="centerY" secondItem="P71-IH-gh5" secondAttribute="centerY" id="fyp-Sy-Xcp"/>
-                            <constraint firstItem="7ju-F1-mCq" firstAttribute="trailing" secondItem="Qcv-Lh-so0" secondAttribute="trailing" constant="15" id="iVy-i0-Het"/>
-                            <constraint firstItem="Qgq-Lh-eyy" firstAttribute="leading" secondItem="gUk-Tv-2EJ" secondAttribute="leading" id="nMu-6d-33O"/>
-                            <constraint firstItem="FRb-XY-4Ty" firstAttribute="leading" secondItem="Qgq-Lh-eyy" secondAttribute="trailing" constant="10" id="wzG-DA-ZiU"/>
-                        </constraints>
                     </view>
                     <navigationItem key="navigationItem" id="rYJ-qG-1qm">
                         <nil key="title"/>
@@ -132,12 +84,6 @@
                             </connections>
                         </button>
                     </navigationItem>
-                    <connections>
-                        <outlet property="cameraButton" destination="gUk-Tv-2EJ" id="8sD-w1-NL2"/>
-                        <outlet property="infoButton" destination="Qgq-Lh-eyy" id="Gvu-4e-7cD"/>
-                        <outlet property="mediaWallButton" destination="Qcv-Lh-so0" id="dka-63-HQO"/>
-                        <outlet property="searchButton" destination="FRb-XY-4Ty" id="gz0-v9-6oV"/>
-                    </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="8KV-da-rpn" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
             </objects>
