@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		3A0121E22CD33F74009AC3EC /* fine_tune_data2.jsonl in Resources */ = {isa = PBXBuildFile; fileRef = 3A0121E12CD33F74009AC3EC /* fine_tune_data2.jsonl */; };
 		3A082DA92CB6BD8500EEE895 /* S06616.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 3A082DA72CB6BD8500EEE895 /* S06616.mp3 */; };
 		3A082DAA2CB6BD8500EEE895 /* S07812.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 3A082DA82CB6BD8500EEE895 /* S07812.mp3 */; };
 		3A082DAB2CB6BD8500EEE895 /* S03569.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 3A082DA62CB6BD8500EEE895 /* S03569.mp3 */; };
@@ -31,6 +32,7 @@
 		3A64C2CF2BC3D9F000CD31B4 /* Base in Resources */ = {isa = PBXBuildFile; fileRef = 3A64C2CE2BC3D9F000CD31B4 /* Base */; };
 		3A64C2D12BC3D9F000CD31B4 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3A64C2D02BC3D9F000CD31B4 /* Assets.xcassets */; };
 		3A64C2D42BC3D9F000CD31B4 /* Base in Resources */ = {isa = PBXBuildFile; fileRef = 3A64C2D32BC3D9F000CD31B4 /* Base */; };
+		3A9914A42CD237AA00FD4620 /* fine_tune_data.jsonl in Sources */ = {isa = PBXBuildFile; fileRef = 3A9914A32CD2379800FD4620 /* fine_tune_data.jsonl */; };
 		3A9D65E82C12EA33000F1995 /* ImageClassifier.mlmodel in Sources */ = {isa = PBXBuildFile; fileRef = 3A9D65E72C12EA33000F1995 /* ImageClassifier.mlmodel */; };
 		3AA8DCC52BC3E82E00A1B8CB /* HomeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AA8DCC42BC3E82E00A1B8CB /* HomeViewController.swift */; };
 		3AAC4E442CAE4737004963A7 /* VoiceViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AAC4E432CAE4737004963A7 /* VoiceViewController.swift */; };
@@ -40,6 +42,7 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		3A0121E12CD33F74009AC3EC /* fine_tune_data2.jsonl */ = {isa = PBXFileReference; lastKnownFileType = text; path = fine_tune_data2.jsonl; sourceTree = "<group>"; };
 		3A082DA62CB6BD8500EEE895 /* S03569.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = S03569.mp3; sourceTree = "<group>"; };
 		3A082DA72CB6BD8500EEE895 /* S06616.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = S06616.mp3; sourceTree = "<group>"; };
 		3A082DA82CB6BD8500EEE895 /* S07812.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = S07812.mp3; sourceTree = "<group>"; };
@@ -73,6 +76,7 @@
 		3A64C2D02BC3D9F000CD31B4 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		3A64C2D32BC3D9F000CD31B4 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		3A64C2D52BC3D9F000CD31B4 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		3A9914A32CD2379800FD4620 /* fine_tune_data.jsonl */ = {isa = PBXFileReference; lastKnownFileType = text; path = fine_tune_data.jsonl; sourceTree = "<group>"; };
 		3A9D65E72C12EA33000F1995 /* ImageClassifier.mlmodel */ = {isa = PBXFileReference; lastKnownFileType = file.mlmodel; path = ImageClassifier.mlmodel; sourceTree = "<group>"; };
 		3AA8DCC42BC3E82E00A1B8CB /* HomeViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewController.swift; sourceTree = "<group>"; };
 		3AAC4E432CAE4737004963A7 /* VoiceViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceViewController.swift; sourceTree = "<group>"; };
@@ -158,6 +162,8 @@
 		3A64C2C62BC3D9F000CD31B4 /* MmcaVer2.0 */ = {
 			isa = PBXGroup;
 			children = (
+				3A0121E12CD33F74009AC3EC /* fine_tune_data2.jsonl */,
+				3A9914A32CD2379800FD4620 /* fine_tune_data.jsonl */,
 				3A64C2C92BC3D9F000CD31B4 /* SceneDelegate.swift */,
 				3A64C2C72BC3D9F000CD31B4 /* AppDelegate.swift */,
 				3A702FF52BCCE5B3000D382D /* InitialViewController */,
@@ -265,6 +271,7 @@
 			files = (
 				3A5A195C2BF5F1B200A57037 /* MMCA002.png in Resources */,
 				3A5A195B2BF5F1B200A57037 /* MMCA001.png in Resources */,
+				3A0121E22CD33F74009AC3EC /* fine_tune_data2.jsonl in Resources */,
 				3A64C2D12BC3D9F000CD31B4 /* Assets.xcassets in Resources */,
 				3A5A195A2BF5F1B200A57037 /* BeaconInfo.db in Resources */,
 				3A082DB92CB7E20A00EEE895 /* Homevideo.mp4 in Resources */,
@@ -299,6 +306,7 @@
 				3A5A194F2BF5F02600A57037 /* FMDatabasePool.m in Sources */,
 				3A5A19502BF5F02600A57037 /* FMDatabaseQueue.m in Sources */,
 				3A5A19342BF5DCD400A57037 /* InitialViewController.swift in Sources */,
+				3A9914A42CD237AA00FD4620 /* fine_tune_data.jsonl in Sources */,
 				3A5A194D2BF5F02600A57037 /* FMDatabase.m in Sources */,
 				3A4934D02C257C8800D2F5AC /* ChatViewController.swift in Sources */,
 				3AEFA4682C1C042C00AAA6F3 /* DetailViewController.swift in Sources */,
