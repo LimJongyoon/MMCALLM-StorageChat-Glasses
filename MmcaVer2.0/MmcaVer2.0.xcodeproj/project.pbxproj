@@ -12,7 +12,6 @@
 		3A082DAA2CB6BD8500EEE895 /* S07812.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 3A082DA82CB6BD8500EEE895 /* S07812.mp3 */; };
 		3A082DAB2CB6BD8500EEE895 /* S03569.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 3A082DA62CB6BD8500EEE895 /* S03569.mp3 */; };
 		3A082DB92CB7E20A00EEE895 /* Homevideo.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 3A082DB82CB7E20A00EEE895 /* Homevideo.mp4 */; };
-		3A14C8B62CDCB8C200DBF881 /* intro.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 3A14C8B52CDCB8C200DBF881 /* intro.mp4 */; };
 		3A448E002BC3E2DC001E7731 /* InfoViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A448DFF2BC3E2DC001E7731 /* InfoViewController.swift */; };
 		3A448E022BC3E40A001E7731 /* SearchViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A448E012BC3E40A001E7731 /* SearchViewController.swift */; };
 		3A4934D02C257C8800D2F5AC /* ChatViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A4934CF2C257C8800D2F5AC /* ChatViewController.swift */; };
@@ -33,6 +32,7 @@
 		3A64C2CF2BC3D9F000CD31B4 /* Base in Resources */ = {isa = PBXBuildFile; fileRef = 3A64C2CE2BC3D9F000CD31B4 /* Base */; };
 		3A64C2D12BC3D9F000CD31B4 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3A64C2D02BC3D9F000CD31B4 /* Assets.xcassets */; };
 		3A64C2D42BC3D9F000CD31B4 /* Base in Resources */ = {isa = PBXBuildFile; fileRef = 3A64C2D32BC3D9F000CD31B4 /* Base */; };
+		3A685D9F2CE36B25005C58DD /* intro.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 3A685D9E2CE36B25005C58DD /* intro.mp4 */; };
 		3A84284A2CD8D625001825FB /* IntroMMCA.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 3A8428492CD8D624001825FB /* IntroMMCA.mp4 */; };
 		3A9914A42CD237AA00FD4620 /* fine_tune_data.jsonl in Sources */ = {isa = PBXBuildFile; fileRef = 3A9914A32CD2379800FD4620 /* fine_tune_data.jsonl */; };
 		3A9D65E82C12EA33000F1995 /* ImageClassifier.mlmodel in Sources */ = {isa = PBXBuildFile; fileRef = 3A9D65E72C12EA33000F1995 /* ImageClassifier.mlmodel */; };
@@ -49,7 +49,6 @@
 		3A082DA72CB6BD8500EEE895 /* S06616.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = S06616.mp3; sourceTree = "<group>"; };
 		3A082DA82CB6BD8500EEE895 /* S07812.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = S07812.mp3; sourceTree = "<group>"; };
 		3A082DB82CB7E20A00EEE895 /* Homevideo.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = Homevideo.mp4; sourceTree = "<group>"; };
-		3A14C8B52CDCB8C200DBF881 /* intro.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = intro.mp4; sourceTree = "<group>"; };
 		3A448DFF2BC3E2DC001E7731 /* InfoViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InfoViewController.swift; sourceTree = "<group>"; };
 		3A448E012BC3E40A001E7731 /* SearchViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchViewController.swift; sourceTree = "<group>"; };
 		3A4934CF2C257C8800D2F5AC /* ChatViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatViewController.swift; sourceTree = "<group>"; };
@@ -79,6 +78,7 @@
 		3A64C2D02BC3D9F000CD31B4 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		3A64C2D32BC3D9F000CD31B4 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		3A64C2D52BC3D9F000CD31B4 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		3A685D9E2CE36B25005C58DD /* intro.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = intro.mp4; sourceTree = "<group>"; };
 		3A8428492CD8D624001825FB /* IntroMMCA.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = IntroMMCA.mp4; sourceTree = "<group>"; };
 		3A9914A32CD2379800FD4620 /* fine_tune_data.jsonl */ = {isa = PBXFileReference; lastKnownFileType = text; path = fine_tune_data.jsonl; sourceTree = "<group>"; };
 		3A9D65E72C12EA33000F1995 /* ImageClassifier.mlmodel */ = {isa = PBXFileReference; lastKnownFileType = file.mlmodel; path = ImageClassifier.mlmodel; sourceTree = "<group>"; };
@@ -182,7 +182,7 @@
 				3A082DA62CB6BD8500EEE895 /* S03569.mp3 */,
 				3A082DA72CB6BD8500EEE895 /* S06616.mp3 */,
 				3A082DA82CB6BD8500EEE895 /* S07812.mp3 */,
-				3A14C8B52CDCB8C200DBF881 /* intro.mp4 */,
+				3A685D9E2CE36B25005C58DD /* intro.mp4 */,
 				3A58A6572CDE087700698ED0 /* intro2.mp4 */,
 				3A082DB82CB7E20A00EEE895 /* Homevideo.mp4 */,
 				3A8428492CD8D624001825FB /* IntroMMCA.mp4 */,
@@ -280,6 +280,7 @@
 				3A0121E22CD33F74009AC3EC /* fine_tune_data2.jsonl in Resources */,
 				3A64C2D12BC3D9F000CD31B4 /* Assets.xcassets in Resources */,
 				3A5A195A2BF5F1B200A57037 /* BeaconInfo.db in Resources */,
+				3A685D9F2CE36B25005C58DD /* intro.mp4 in Resources */,
 				3A082DB92CB7E20A00EEE895 /* Homevideo.mp4 in Resources */,
 				3A64C2D42BC3D9F000CD31B4 /* Base in Resources */,
 				3A082DA92CB6BD8500EEE895 /* S06616.mp3 in Resources */,
@@ -289,7 +290,6 @@
 				3A082DAB2CB6BD8500EEE895 /* S03569.mp3 in Resources */,
 				3A64C2CF2BC3D9F000CD31B4 /* Base in Resources */,
 				3A5A195D2BF5F1B200A57037 /* MMCA003.png in Resources */,
-				3A14C8B62CDCB8C200DBF881 /* intro.mp4 in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
