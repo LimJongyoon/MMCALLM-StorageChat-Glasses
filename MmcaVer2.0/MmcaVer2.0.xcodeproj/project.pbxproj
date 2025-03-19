@@ -12,7 +12,7 @@
 		3A082DAA2CB6BD8500EEE895 /* S07812.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 3A082DA82CB6BD8500EEE895 /* S07812.mp3 */; };
 		3A082DAB2CB6BD8500EEE895 /* S03569.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 3A082DA62CB6BD8500EEE895 /* S03569.mp3 */; };
 		3A082DB92CB7E20A00EEE895 /* Homevideo.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 3A082DB82CB7E20A00EEE895 /* Homevideo.mp4 */; };
-		3A12574F2D7825140085F32A /* deviceInfo 2.json in Resources */ = {isa = PBXBuildFile; fileRef = 3A12574E2D7825140085F32A /* deviceInfo 2.json */; };
+		3A12574F2D7825140085F32A /* deviceInfo_save.json in Resources */ = {isa = PBXBuildFile; fileRef = 3A12574E2D7825140085F32A /* deviceInfo_save.json */; };
 		3A25C2882D704C0200F6952F /* deviceInfo.json in Resources */ = {isa = PBXBuildFile; fileRef = 3A25C2872D704BF300F6952F /* deviceInfo.json */; };
 		3A448E002BC3E2DC001E7731 /* InfoViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A448DFF2BC3E2DC001E7731 /* InfoViewController.swift */; };
 		3A448E022BC3E40A001E7731 /* SearchViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A448E012BC3E40A001E7731 /* SearchViewController.swift */; };
@@ -51,7 +51,7 @@
 		3A082DA72CB6BD8500EEE895 /* S06616.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = S06616.mp3; sourceTree = "<group>"; };
 		3A082DA82CB6BD8500EEE895 /* S07812.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = S07812.mp3; sourceTree = "<group>"; };
 		3A082DB82CB7E20A00EEE895 /* Homevideo.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = Homevideo.mp4; sourceTree = "<group>"; };
-		3A12574E2D7825140085F32A /* deviceInfo 2.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "deviceInfo 2.json"; sourceTree = "<group>"; };
+		3A12574E2D7825140085F32A /* deviceInfo_save.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = deviceInfo_save.json; sourceTree = "<group>"; };
 		3A25C2872D704BF300F6952F /* deviceInfo.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = deviceInfo.json; sourceTree = "<group>"; };
 		3A448DFF2BC3E2DC001E7731 /* InfoViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InfoViewController.swift; sourceTree = "<group>"; };
 		3A448E012BC3E40A001E7731 /* SearchViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchViewController.swift; sourceTree = "<group>"; };
@@ -171,7 +171,7 @@
 			isa = PBXGroup;
 			children = (
 				3A25C2872D704BF300F6952F /* deviceInfo.json */,
-				3A12574E2D7825140085F32A /* deviceInfo 2.json */,
+				3A12574E2D7825140085F32A /* deviceInfo_save.json */,
 				3A0121E12CD33F74009AC3EC /* fine_tune_data2.jsonl */,
 				3A9914A32CD2379800FD4620 /* fine_tune_data.jsonl */,
 				3A64C2C92BC3D9F000CD31B4 /* SceneDelegate.swift */,
@@ -283,7 +283,7 @@
 			files = (
 				3A5A195C2BF5F1B200A57037 /* MMCA002.png in Resources */,
 				3A5A195B2BF5F1B200A57037 /* MMCA001.png in Resources */,
-				3A12574F2D7825140085F32A /* deviceInfo 2.json in Resources */,
+				3A12574F2D7825140085F32A /* deviceInfo_save.json in Resources */,
 				3A0121E22CD33F74009AC3EC /* fine_tune_data2.jsonl in Resources */,
 				3A25C2882D704C0200F6952F /* deviceInfo.json in Resources */,
 				3A64C2D12BC3D9F000CD31B4 /* Assets.xcassets in Resources */,
