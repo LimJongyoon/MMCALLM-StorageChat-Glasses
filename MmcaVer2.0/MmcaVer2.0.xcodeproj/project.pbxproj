@@ -8,9 +8,9 @@
 
 /* Begin PBXBuildFile section */
 		3A0121E22CD33F74009AC3EC /* fine_tune_data2.jsonl in Resources */ = {isa = PBXBuildFile; fileRef = 3A0121E12CD33F74009AC3EC /* fine_tune_data2.jsonl */; };
-		3A082DA92CB6BD8500EEE895 /* S06616.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 3A082DA72CB6BD8500EEE895 /* S06616.mp3 */; };
-		3A082DAA2CB6BD8500EEE895 /* S07812.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 3A082DA82CB6BD8500EEE895 /* S07812.mp3 */; };
-		3A082DAB2CB6BD8500EEE895 /* S03569.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 3A082DA62CB6BD8500EEE895 /* S03569.mp3 */; };
+		3A082DA92CB6BD8500EEE895 /* Sf06616.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 3A082DA72CB6BD8500EEE895 /* Sf06616.mp3 */; };
+		3A082DAA2CB6BD8500EEE895 /* Sf07812.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 3A082DA82CB6BD8500EEE895 /* Sf07812.mp3 */; };
+		3A082DAB2CB6BD8500EEE895 /* Sf03569.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 3A082DA62CB6BD8500EEE895 /* Sf03569.mp3 */; };
 		3A082DB92CB7E20A00EEE895 /* Homevideo.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 3A082DB82CB7E20A00EEE895 /* Homevideo.mp4 */; };
 		3A12574F2D7825140085F32A /* deviceInfo_save.json in Resources */ = {isa = PBXBuildFile; fileRef = 3A12574E2D7825140085F32A /* deviceInfo_save.json */; };
 		3A25C2882D704C0200F6952F /* deviceInfo.json in Resources */ = {isa = PBXBuildFile; fileRef = 3A25C2872D704BF300F6952F /* deviceInfo.json */; };
@@ -47,9 +47,9 @@
 
 /* Begin PBXFileReference section */
 		3A0121E12CD33F74009AC3EC /* fine_tune_data2.jsonl */ = {isa = PBXFileReference; lastKnownFileType = text; path = fine_tune_data2.jsonl; sourceTree = "<group>"; };
-		3A082DA62CB6BD8500EEE895 /* S03569.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = S03569.mp3; sourceTree = "<group>"; };
-		3A082DA72CB6BD8500EEE895 /* S06616.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = S06616.mp3; sourceTree = "<group>"; };
-		3A082DA82CB6BD8500EEE895 /* S07812.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = S07812.mp3; sourceTree = "<group>"; };
+		3A082DA62CB6BD8500EEE895 /* Sf03569.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = Sf03569.mp3; sourceTree = "<group>"; };
+		3A082DA72CB6BD8500EEE895 /* Sf06616.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = Sf06616.mp3; sourceTree = "<group>"; };
+		3A082DA82CB6BD8500EEE895 /* Sf07812.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = Sf07812.mp3; sourceTree = "<group>"; };
 		3A082DB82CB7E20A00EEE895 /* Homevideo.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = Homevideo.mp4; sourceTree = "<group>"; };
 		3A12574E2D7825140085F32A /* deviceInfo_save.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = deviceInfo_save.json; sourceTree = "<group>"; };
 		3A25C2872D704BF300F6952F /* deviceInfo.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = deviceInfo.json; sourceTree = "<group>"; };
@@ -185,9 +185,9 @@
 				3A9D65E72C12EA33000F1995 /* ImageClassifier.mlmodel */,
 				3A64C2D22BC3D9F000CD31B4 /* LaunchScreen.storyboard */,
 				3A64C2D52BC3D9F000CD31B4 /* Info.plist */,
-				3A082DA62CB6BD8500EEE895 /* S03569.mp3 */,
-				3A082DA72CB6BD8500EEE895 /* S06616.mp3 */,
-				3A082DA82CB6BD8500EEE895 /* S07812.mp3 */,
+				3A082DA62CB6BD8500EEE895 /* Sf03569.mp3 */,
+				3A082DA72CB6BD8500EEE895 /* Sf06616.mp3 */,
+				3A082DA82CB6BD8500EEE895 /* Sf07812.mp3 */,
 				3A685D9E2CE36B25005C58DD /* intro.mp4 */,
 				3A58A6572CDE087700698ED0 /* intro2.mp4 */,
 				3A082DB82CB7E20A00EEE895 /* Homevideo.mp4 */,
@@ -291,11 +291,11 @@
 				3A685D9F2CE36B25005C58DD /* intro.mp4 in Resources */,
 				3A082DB92CB7E20A00EEE895 /* Homevideo.mp4 in Resources */,
 				3A64C2D42BC3D9F000CD31B4 /* Base in Resources */,
-				3A082DA92CB6BD8500EEE895 /* S06616.mp3 in Resources */,
-				3A082DAA2CB6BD8500EEE895 /* S07812.mp3 in Resources */,
+				3A082DA92CB6BD8500EEE895 /* Sf06616.mp3 in Resources */,
+				3A082DAA2CB6BD8500EEE895 /* Sf07812.mp3 in Resources */,
 				3A58A6582CDE087700698ED0 /* intro2.mp4 in Resources */,
 				3A84284A2CD8D625001825FB /* IntroMMCA.mp4 in Resources */,
-				3A082DAB2CB6BD8500EEE895 /* S03569.mp3 in Resources */,
+				3A082DAB2CB6BD8500EEE895 /* Sf03569.mp3 in Resources */,
 				3A64C2CF2BC3D9F000CD31B4 /* Base in Resources */,
 				3A5A195D2BF5F1B200A57037 /* MMCA003.png in Resources */,
 			);
