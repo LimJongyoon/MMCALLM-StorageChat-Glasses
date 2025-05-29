@@ -40,24 +40,28 @@
     <key>UIUserInterfaceStyle</key>
     <string>Light</string>
 
-    <!-- 모든 도메인에 대해 ATS 예외 허용 -->
+    <!-- 🔐 App Transport Security 예외 설정 -->
     <key>NSAppTransportSecurity</key>
     <dict>
+        <!-- 기본적으로 모든 로드를 허용 (테스트용) -->
         <key>NSAllowsArbitraryLoads</key>
         <true/>
+
+        <!-- 도메인 별 예외 처리 -->
         <key>NSExceptionDomains</key>
         <dict>
-            <key>example.com</key> <!-- HTTP를 허용할 도메인 -->
+            <key>atfuturelab.sogang.ac.kr</key>
             <dict>
                 <key>NSIncludesSubdomains</key>
                 <true/>
-                <key>NSTemporaryExceptionAllowsInsecureHTTPLoads</key>
-                <true/> <!-- 이 설정을 통해 HTTP 요청을 허용 -->
+                <key>NSExceptionAllowsInsecureHTTPLoads</key>
+                <true/>
+                <key>NSExceptionRequiresForwardSecrecy</key>
+                <false/>
                 <key>NSTemporaryExceptionMinimumTLSVersion</key>
-                <string>TLSv1.0</string> <!-- TLS 버전 예외 허용 -->
+                <string>TLSv1.0</string>
             </dict>
         </dict>
     </dict>
-
 </dict>
 </plist>
