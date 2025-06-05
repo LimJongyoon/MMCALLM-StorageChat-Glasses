@@ -57,22 +57,22 @@ class InitialViewController: UIViewController {
     
     @IBAction func Seoul(_ sender: UIButton) {
         animateButton(sender) // 애니메이션 추가
-        switchToTab(index: 0)
+        switchToTab(index: 1)
     }
 
     @IBAction func Guwacheon(_ sender: UIButton) {
         animateButton(sender) // 애니메이션 추가
-        switchToTab(index: 0)
+        switchToTab(index: 1)
     }
 
     @IBAction func deoksugoong(_ sender: UIButton) {
         animateButton(sender) // 애니메이션 추가
-        switchToTab(index: 0)
+        switchToTab(index: 1)
     }
 
     @IBAction func cheongju(_ sender: Any) {
         animateButton(sender as! UIButton) // 애니메이션 추가
-        switchToTab(index: 0)
+        switchToTab(index: 1)
     }
 
     // 버튼 애니메이션 함수
