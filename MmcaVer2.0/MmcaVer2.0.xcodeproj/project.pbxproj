@@ -13,7 +13,15 @@
 		3A082DAB2CB6BD8500EEE895 /* Sf03569.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 3A082DA62CB6BD8500EEE895 /* Sf03569.mp3 */; };
 		3A082DB92CB7E20A00EEE895 /* Homevideo.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 3A082DB82CB7E20A00EEE895 /* Homevideo.mp4 */; };
 		3A12574F2D7825140085F32A /* deviceInfo_save.json in Resources */ = {isa = PBXBuildFile; fileRef = 3A12574E2D7825140085F32A /* deviceInfo_save.json */; };
-		3A1B952D2E65484000795C52 /* ImageClassifier.mlmodel in Sources */ = {isa = PBXBuildFile; fileRef = 3A1B952C2E65484000795C52 /* ImageClassifier.mlmodel */; };
+		3A1B952D2E65484000795C52 /* MMCA0901.mlmodel in Sources */ = {isa = PBXBuildFile; fileRef = 3A1B952C2E65484000795C52 /* MMCA0901.mlmodel */; };
+		3A1B95362E66D6EC00795C52 /* Sf04027.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 3A1B95302E66D6EC00795C52 /* Sf04027.mp3 */; };
+		3A1B95372E66D6EC00795C52 /* Sf03956.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 3A1B952F2E66D6EC00795C52 /* Sf03956.mp3 */; };
+		3A1B95382E66D6EC00795C52 /* Sf08164.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 3A1B95352E66D6EC00795C52 /* Sf08164.mp3 */; };
+		3A1B95392E66D6EC00795C52 /* Sf06685.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 3A1B95332E66D6EC00795C52 /* Sf06685.mp3 */; };
+		3A1B953A2E66D6EC00795C52 /* Sf05301.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 3A1B95322E66D6EC00795C52 /* Sf05301.mp3 */; };
+		3A1B953B2E66D6EC00795C52 /* Sf02107.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 3A1B952E2E66D6EC00795C52 /* Sf02107.mp3 */; };
+		3A1B953C2E66D6EC00795C52 /* Sf04423.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 3A1B95312E66D6EC00795C52 /* Sf04423.mp3 */; };
+		3A1B953D2E66D6EC00795C52 /* Sf07541.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 3A1B95342E66D6EC00795C52 /* Sf07541.mp3 */; };
 		3A25C2882D704C0200F6952F /* deviceInfo.json in Resources */ = {isa = PBXBuildFile; fileRef = 3A25C2872D704BF300F6952F /* deviceInfo.json */; };
 		3A448E002BC3E2DC001E7731 /* InfoViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A448DFF2BC3E2DC001E7731 /* InfoViewController.swift */; };
 		3A448E022BC3E40A001E7731 /* SearchViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A448E012BC3E40A001E7731 /* SearchViewController.swift */; };
@@ -41,6 +49,9 @@
 		3A9D65E82C12EA33000F1995 /* MMCA0831.mlmodel in Sources */ = {isa = PBXBuildFile; fileRef = 3A9D65E72C12EA33000F1995 /* MMCA0831.mlmodel */; };
 		3AA8DCC52BC3E82E00A1B8CB /* HomeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AA8DCC42BC3E82E00A1B8CB /* HomeViewController.swift */; };
 		3AAC4E442CAE4737004963A7 /* VoiceViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AAC4E432CAE4737004963A7 /* VoiceViewController.swift */; };
+		3ABF59972E67DD5400BED7DC /* MMCA0902.mlmodel in Sources */ = {isa = PBXBuildFile; fileRef = 3ABF59962E67DD5400BED7DC /* MMCA0902.mlmodel */; };
+		3ABF59992E67E72D00BED7DC /* ImageClassifier.mlmodel in Sources */ = {isa = PBXBuildFile; fileRef = 3ABF59982E67E72D00BED7DC /* ImageClassifier.mlmodel */; };
+		3ABF599B2E6802A500BED7DC /* beep.caf in Resources */ = {isa = PBXBuildFile; fileRef = 3ABF599A2E6802A500BED7DC /* beep.caf */; };
 		3AC052252CB5942B00279689 /* CamDetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AC052242CB5942B00279689 /* CamDetailViewController.swift */; };
 		3AD32E052C46848E00EA32BC /* ACameraViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AD32E042C46848E00EA32BC /* ACameraViewController.swift */; };
 		3AEFA4682C1C042C00AAA6F3 /* DetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AEFA4672C1C042C00AAA6F3 /* DetailViewController.swift */; };
@@ -53,7 +64,15 @@
 		3A082DA82CB6BD8500EEE895 /* Sf07812.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = Sf07812.mp3; sourceTree = "<group>"; };
 		3A082DB82CB7E20A00EEE895 /* Homevideo.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = Homevideo.mp4; sourceTree = "<group>"; };
 		3A12574E2D7825140085F32A /* deviceInfo_save.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = deviceInfo_save.json; sourceTree = "<group>"; };
-		3A1B952C2E65484000795C52 /* ImageClassifier.mlmodel */ = {isa = PBXFileReference; lastKnownFileType = file.mlmodel; path = ImageClassifier.mlmodel; sourceTree = "<group>"; };
+		3A1B952C2E65484000795C52 /* MMCA0901.mlmodel */ = {isa = PBXFileReference; lastKnownFileType = file.mlmodel; path = MMCA0901.mlmodel; sourceTree = "<group>"; };
+		3A1B952E2E66D6EC00795C52 /* Sf02107.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = Sf02107.mp3; sourceTree = "<group>"; };
+		3A1B952F2E66D6EC00795C52 /* Sf03956.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = Sf03956.mp3; sourceTree = "<group>"; };
+		3A1B95302E66D6EC00795C52 /* Sf04027.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = Sf04027.mp3; sourceTree = "<group>"; };
+		3A1B95312E66D6EC00795C52 /* Sf04423.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = Sf04423.mp3; sourceTree = "<group>"; };
+		3A1B95322E66D6EC00795C52 /* Sf05301.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = Sf05301.mp3; sourceTree = "<group>"; };
+		3A1B95332E66D6EC00795C52 /* Sf06685.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = Sf06685.mp3; sourceTree = "<group>"; };
+		3A1B95342E66D6EC00795C52 /* Sf07541.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = Sf07541.mp3; sourceTree = "<group>"; };
+		3A1B95352E66D6EC00795C52 /* Sf08164.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = Sf08164.mp3; sourceTree = "<group>"; };
 		3A25C2872D704BF300F6952F /* deviceInfo.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = deviceInfo.json; sourceTree = "<group>"; };
 		3A448DFF2BC3E2DC001E7731 /* InfoViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InfoViewController.swift; sourceTree = "<group>"; };
 		3A448E012BC3E40A001E7731 /* SearchViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchViewController.swift; sourceTree = "<group>"; };
@@ -90,6 +109,9 @@
 		3A9D65E72C12EA33000F1995 /* MMCA0831.mlmodel */ = {isa = PBXFileReference; lastKnownFileType = file.mlmodel; path = MMCA0831.mlmodel; sourceTree = "<group>"; };
 		3AA8DCC42BC3E82E00A1B8CB /* HomeViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewController.swift; sourceTree = "<group>"; };
 		3AAC4E432CAE4737004963A7 /* VoiceViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceViewController.swift; sourceTree = "<group>"; };
+		3ABF59962E67DD5400BED7DC /* MMCA0902.mlmodel */ = {isa = PBXFileReference; lastKnownFileType = file.mlmodel; path = MMCA0902.mlmodel; sourceTree = "<group>"; };
+		3ABF59982E67E72D00BED7DC /* ImageClassifier.mlmodel */ = {isa = PBXFileReference; lastKnownFileType = file.mlmodel; path = ImageClassifier.mlmodel; sourceTree = "<group>"; };
+		3ABF599A2E6802A500BED7DC /* beep.caf */ = {isa = PBXFileReference; lastKnownFileType = file; path = beep.caf; sourceTree = "<group>"; };
 		3AC052242CB5942B00279689 /* CamDetailViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CamDetailViewController.swift; sourceTree = "<group>"; };
 		3AD32E042C46848E00EA32BC /* ACameraViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ACameraViewController.swift; sourceTree = "<group>"; };
 		3AEFA4672C1C042C00AAA6F3 /* DetailViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetailViewController.swift; sourceTree = "<group>"; };
@@ -184,12 +206,23 @@
 				3AAC4E3E2CAE469B004963A7 /* Useless */,
 				3A64C2CD2BC3D9F000CD31B4 /* Main.storyboard */,
 				3A64C2D02BC3D9F000CD31B4 /* Assets.xcassets */,
+				3ABF59962E67DD5400BED7DC /* MMCA0902.mlmodel */,
 				3A9D65E72C12EA33000F1995 /* MMCA0831.mlmodel */,
-				3A1B952C2E65484000795C52 /* ImageClassifier.mlmodel */,
+				3A1B952C2E65484000795C52 /* MMCA0901.mlmodel */,
+				3ABF59982E67E72D00BED7DC /* ImageClassifier.mlmodel */,
 				3A64C2D22BC3D9F000CD31B4 /* LaunchScreen.storyboard */,
 				3A64C2D52BC3D9F000CD31B4 /* Info.plist */,
 				3A082DA62CB6BD8500EEE895 /* Sf03569.mp3 */,
 				3A082DA72CB6BD8500EEE895 /* Sf06616.mp3 */,
+				3A1B952E2E66D6EC00795C52 /* Sf02107.mp3 */,
+				3A1B952F2E66D6EC00795C52 /* Sf03956.mp3 */,
+				3A1B95302E66D6EC00795C52 /* Sf04027.mp3 */,
+				3A1B95312E66D6EC00795C52 /* Sf04423.mp3 */,
+				3A1B95322E66D6EC00795C52 /* Sf05301.mp3 */,
+				3A1B95332E66D6EC00795C52 /* Sf06685.mp3 */,
+				3ABF599A2E6802A500BED7DC /* beep.caf */,
+				3A1B95342E66D6EC00795C52 /* Sf07541.mp3 */,
+				3A1B95352E66D6EC00795C52 /* Sf08164.mp3 */,
 				3A082DA82CB6BD8500EEE895 /* Sf07812.mp3 */,
 				3A685D9E2CE36B25005C58DD /* intro.mp4 */,
 				3A58A6572CDE087700698ED0 /* intro2.mp4 */,
@@ -286,6 +319,7 @@
 			files = (
 				3A5A195C2BF5F1B200A57037 /* MMCA002.png in Resources */,
 				3A5A195B2BF5F1B200A57037 /* MMCA001.png in Resources */,
+				3ABF599B2E6802A500BED7DC /* beep.caf in Resources */,
 				3A12574F2D7825140085F32A /* deviceInfo_save.json in Resources */,
 				3A0121E22CD33F74009AC3EC /* fine_tune_data2.jsonl in Resources */,
 				3A25C2882D704C0200F6952F /* deviceInfo.json in Resources */,
@@ -295,6 +329,14 @@
 				3A082DB92CB7E20A00EEE895 /* Homevideo.mp4 in Resources */,
 				3A64C2D42BC3D9F000CD31B4 /* Base in Resources */,
 				3A082DA92CB6BD8500EEE895 /* Sf06616.mp3 in Resources */,
+				3A1B95362E66D6EC00795C52 /* Sf04027.mp3 in Resources */,
+				3A1B95372E66D6EC00795C52 /* Sf03956.mp3 in Resources */,
+				3A1B95382E66D6EC00795C52 /* Sf08164.mp3 in Resources */,
+				3A1B95392E66D6EC00795C52 /* Sf06685.mp3 in Resources */,
+				3A1B953A2E66D6EC00795C52 /* Sf05301.mp3 in Resources */,
+				3A1B953B2E66D6EC00795C52 /* Sf02107.mp3 in Resources */,
+				3A1B953C2E66D6EC00795C52 /* Sf04423.mp3 in Resources */,
+				3A1B953D2E66D6EC00795C52 /* Sf07541.mp3 in Resources */,
 				3A082DAA2CB6BD8500EEE895 /* Sf07812.mp3 in Resources */,
 				3A58A6582CDE087700698ED0 /* intro2.mp4 in Resources */,
 				3A84284A2CD8D625001825FB /* IntroMMCA.mp4 in Resources */,
@@ -315,10 +357,12 @@
 				3AD32E052C46848E00EA32BC /* ACameraViewController.swift in Sources */,
 				3A64C2C82BC3D9F000CD31B4 /* AppDelegate.swift in Sources */,
 				3AAC4E442CAE4737004963A7 /* VoiceViewController.swift in Sources */,
-				3A1B952D2E65484000795C52 /* ImageClassifier.mlmodel in Sources */,
+				3A1B952D2E65484000795C52 /* MMCA0901.mlmodel in Sources */,
+				3ABF59992E67E72D00BED7DC /* ImageClassifier.mlmodel in Sources */,
 				3A448E002BC3E2DC001E7731 /* InfoViewController.swift in Sources */,
 				3A448E022BC3E40A001E7731 /* SearchViewController.swift in Sources */,
 				3A9D65E82C12EA33000F1995 /* MMCA0831.mlmodel in Sources */,
+				3ABF59972E67DD5400BED7DC /* MMCA0902.mlmodel in Sources */,
 				3A64C2CA2BC3D9F000CD31B4 /* SceneDelegate.swift in Sources */,
 				3A5A194E2BF5F02600A57037 /* FMDatabaseAdditions.m in Sources */,
 				3A5A19512BF5F02600A57037 /* FMResultSet.m in Sources */,
