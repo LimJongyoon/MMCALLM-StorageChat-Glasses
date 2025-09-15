@@ -13,6 +13,7 @@
 		3A082DAB2CB6BD8500EEE895 /* Sf03569.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 3A082DA62CB6BD8500EEE895 /* Sf03569.mp3 */; };
 		3A082DB92CB7E20A00EEE895 /* Homevideo.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 3A082DB82CB7E20A00EEE895 /* Homevideo.mp4 */; };
 		3A12574F2D7825140085F32A /* deviceInfo_save.json in Resources */ = {isa = PBXBuildFile; fileRef = 3A12574E2D7825140085F32A /* deviceInfo_save.json */; };
+		3A1AA3B12E7805690052AAC1 /* Near.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 3A1AA3B02E7805690052AAC1 /* Near.mp3 */; };
 		3A1B952D2E65484000795C52 /* MMCA0901.mlmodel in Sources */ = {isa = PBXBuildFile; fileRef = 3A1B952C2E65484000795C52 /* MMCA0901.mlmodel */; };
 		3A1B95362E66D6EC00795C52 /* Sf04027.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 3A1B95302E66D6EC00795C52 /* Sf04027.mp3 */; };
 		3A1B95372E66D6EC00795C52 /* Sf03956.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 3A1B952F2E66D6EC00795C52 /* Sf03956.mp3 */; };
@@ -64,6 +65,7 @@
 		3A082DA82CB6BD8500EEE895 /* Sf07812.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = Sf07812.mp3; sourceTree = "<group>"; };
 		3A082DB82CB7E20A00EEE895 /* Homevideo.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = Homevideo.mp4; sourceTree = "<group>"; };
 		3A12574E2D7825140085F32A /* deviceInfo_save.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = deviceInfo_save.json; sourceTree = "<group>"; };
+		3A1AA3B02E7805690052AAC1 /* Near.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = Near.mp3; sourceTree = "<group>"; };
 		3A1B952C2E65484000795C52 /* MMCA0901.mlmodel */ = {isa = PBXFileReference; lastKnownFileType = file.mlmodel; path = MMCA0901.mlmodel; sourceTree = "<group>"; };
 		3A1B952E2E66D6EC00795C52 /* Sf02107.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = Sf02107.mp3; sourceTree = "<group>"; };
 		3A1B952F2E66D6EC00795C52 /* Sf03956.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = Sf03956.mp3; sourceTree = "<group>"; };
@@ -221,6 +223,7 @@
 				3A1B95322E66D6EC00795C52 /* Sf05301.mp3 */,
 				3A1B95332E66D6EC00795C52 /* Sf06685.mp3 */,
 				3ABF599A2E6802A500BED7DC /* beep.caf */,
+				3A1AA3B02E7805690052AAC1 /* Near.mp3 */,
 				3A1B95342E66D6EC00795C52 /* Sf07541.mp3 */,
 				3A1B95352E66D6EC00795C52 /* Sf08164.mp3 */,
 				3A082DA82CB6BD8500EEE895 /* Sf07812.mp3 */,
@@ -335,6 +338,7 @@
 				3A1B95392E66D6EC00795C52 /* Sf06685.mp3 in Resources */,
 				3A1B953A2E66D6EC00795C52 /* Sf05301.mp3 in Resources */,
 				3A1B953B2E66D6EC00795C52 /* Sf02107.mp3 in Resources */,
+				3A1AA3B12E7805690052AAC1 /* Near.mp3 in Resources */,
 				3A1B953C2E66D6EC00795C52 /* Sf04423.mp3 in Resources */,
 				3A1B953D2E66D6EC00795C52 /* Sf07541.mp3 in Resources */,
 				3A082DAA2CB6BD8500EEE895 /* Sf07812.mp3 in Resources */,
