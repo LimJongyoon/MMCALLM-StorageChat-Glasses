@@ -46,7 +46,7 @@
 		3A64C2D42BC3D9F000CD31B4 /* Base in Resources */ = {isa = PBXBuildFile; fileRef = 3A64C2D32BC3D9F000CD31B4 /* Base */; };
 		3A685D9F2CE36B25005C58DD /* intro.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 3A685D9E2CE36B25005C58DD /* intro.mp4 */; };
 		3A6ED5B12E78EE010005CCAB /* touch.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 3A6ED5B02E78EE010005CCAB /* touch.mp3 */; };
-		3A6ED5B32E7900830005CCAB /* meta.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 3A6ED5B22E7900830005CCAB /* meta.mp4 */; };
+		3A6ED5B52E7901ED0005CCAB /* meta2.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 3A6ED5B42E7901ED0005CCAB /* meta2.mp4 */; };
 		3A84284A2CD8D625001825FB /* IntroMMCA.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 3A8428492CD8D624001825FB /* IntroMMCA.mp4 */; };
 		3A9914A42CD237AA00FD4620 /* fine_tune_data.jsonl in Sources */ = {isa = PBXBuildFile; fileRef = 3A9914A32CD2379800FD4620 /* fine_tune_data.jsonl */; };
 		3A9D65E82C12EA33000F1995 /* MMCA0831.mlmodel in Sources */ = {isa = PBXBuildFile; fileRef = 3A9D65E72C12EA33000F1995 /* MMCA0831.mlmodel */; };
@@ -109,7 +109,7 @@
 		3A64C2D52BC3D9F000CD31B4 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		3A685D9E2CE36B25005C58DD /* intro.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = intro.mp4; sourceTree = "<group>"; };
 		3A6ED5B02E78EE010005CCAB /* touch.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = touch.mp3; sourceTree = "<group>"; };
-		3A6ED5B22E7900830005CCAB /* meta.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = meta.mp4; sourceTree = "<group>"; };
+		3A6ED5B42E7901ED0005CCAB /* meta2.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = meta2.mp4; sourceTree = "<group>"; };
 		3A8428492CD8D624001825FB /* IntroMMCA.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = IntroMMCA.mp4; sourceTree = "<group>"; };
 		3A9914A32CD2379800FD4620 /* fine_tune_data.jsonl */ = {isa = PBXFileReference; lastKnownFileType = text; path = fine_tune_data.jsonl; sourceTree = "<group>"; };
 		3A9D65E72C12EA33000F1995 /* MMCA0831.mlmodel */ = {isa = PBXFileReference; lastKnownFileType = file.mlmodel; path = MMCA0831.mlmodel; sourceTree = "<group>"; };
@@ -218,7 +218,6 @@
 				3ABF59982E67E72D00BED7DC /* ImageClassifier.mlmodel */,
 				3A64C2D22BC3D9F000CD31B4 /* LaunchScreen.storyboard */,
 				3A64C2D52BC3D9F000CD31B4 /* Info.plist */,
-				3A6ED5B22E7900830005CCAB /* meta.mp4 */,
 				3A082DA62CB6BD8500EEE895 /* Sf03569.mp3 */,
 				3A082DA72CB6BD8500EEE895 /* Sf06616.mp3 */,
 				3A1B952E2E66D6EC00795C52 /* Sf02107.mp3 */,
@@ -233,6 +232,7 @@
 				3A1B95342E66D6EC00795C52 /* Sf07541.mp3 */,
 				3A1B95352E66D6EC00795C52 /* Sf08164.mp3 */,
 				3A082DA82CB6BD8500EEE895 /* Sf07812.mp3 */,
+				3A6ED5B42E7901ED0005CCAB /* meta2.mp4 */,
 				3A685D9E2CE36B25005C58DD /* intro.mp4 */,
 				3A58A6572CDE087700698ED0 /* intro2.mp4 */,
 				3A082DB82CB7E20A00EEE895 /* Homevideo.mp4 */,
@@ -335,9 +335,9 @@
 				3A64C2D12BC3D9F000CD31B4 /* Assets.xcassets in Resources */,
 				3A5A195A2BF5F1B200A57037 /* BeaconInfo.db in Resources */,
 				3A685D9F2CE36B25005C58DD /* intro.mp4 in Resources */,
-				3A6ED5B32E7900830005CCAB /* meta.mp4 in Resources */,
 				3A082DB92CB7E20A00EEE895 /* Homevideo.mp4 in Resources */,
 				3A6ED5B12E78EE010005CCAB /* touch.mp3 in Resources */,
+				3A6ED5B52E7901ED0005CCAB /* meta2.mp4 in Resources */,
 				3A64C2D42BC3D9F000CD31B4 /* Base in Resources */,
 				3A082DA92CB6BD8500EEE895 /* Sf06616.mp3 in Resources */,
 				3A1B95362E66D6EC00795C52 /* Sf04027.mp3 in Resources */,
