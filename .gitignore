@@ -17,6 +17,9 @@ DerivedData/
 !default.perspectivev3
 xcuserdata/
 
+ChatViewController.swift
+VoiceViewController.swift
+
 ## Other
 *.moved-aside
 *.xccheckout
