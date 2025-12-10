@@ -55,8 +55,7 @@
 		3ABF59972E67DD5400BED7DC /* MMCA0902.mlmodel in Sources */ = {isa = PBXBuildFile; fileRef = 3ABF59962E67DD5400BED7DC /* MMCA0902.mlmodel */; };
 		3ABF59992E67E72D00BED7DC /* ImageClassifier.mlmodel in Sources */ = {isa = PBXBuildFile; fileRef = 3ABF59982E67E72D00BED7DC /* ImageClassifier.mlmodel */; };
 		3ABF599B2E6802A500BED7DC /* beep.caf in Resources */ = {isa = PBXBuildFile; fileRef = 3ABF599A2E6802A500BED7DC /* beep.caf */; };
-		3AC052252CB5942B00279689 /* CamDetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AC052242CB5942B00279689 /* CamDetailViewController.swift */; };
-		3AD32E052C46848E00EA32BC /* ACameraViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AD32E042C46848E00EA32BC /* ACameraViewController.swift */; };
+		3AE584CE2EE95978004BF1FF /* ACameraViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AE584CD2EE95971004BF1FF /* ACameraViewController.swift */; };
 		3AEFA4682C1C042C00AAA6F3 /* DetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AEFA4672C1C042C00AAA6F3 /* DetailViewController.swift */; };
 /* End PBXBuildFile section */
 
@@ -118,8 +117,7 @@
 		3ABF59962E67DD5400BED7DC /* MMCA0902.mlmodel */ = {isa = PBXFileReference; lastKnownFileType = file.mlmodel; path = MMCA0902.mlmodel; sourceTree = "<group>"; };
 		3ABF59982E67E72D00BED7DC /* ImageClassifier.mlmodel */ = {isa = PBXFileReference; lastKnownFileType = file.mlmodel; path = ImageClassifier.mlmodel; sourceTree = "<group>"; };
 		3ABF599A2E6802A500BED7DC /* beep.caf */ = {isa = PBXFileReference; lastKnownFileType = file; path = beep.caf; sourceTree = "<group>"; };
-		3AC052242CB5942B00279689 /* CamDetailViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CamDetailViewController.swift; sourceTree = "<group>"; };
-		3AD32E042C46848E00EA32BC /* ACameraViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ACameraViewController.swift; sourceTree = "<group>"; };
+		3AE584CD2EE95971004BF1FF /* ACameraViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ACameraViewController.swift; sourceTree = "<group>"; };
 		3AEFA4672C1C042C00AAA6F3 /* DetailViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetailViewController.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -252,14 +250,13 @@
 		3AA8DCC62BC3E83800A1B8CB /* BoxTableViewController */ = {
 			isa = PBXGroup;
 			children = (
+				3AE584CD2EE95971004BF1FF /* ACameraViewController.swift */,
 				3AA8DCC42BC3E82E00A1B8CB /* HomeViewController.swift */,
 				3A448DFF2BC3E2DC001E7731 /* InfoViewController.swift */,
 				3A448E012BC3E40A001E7731 /* SearchViewController.swift */,
 				3AEFA4672C1C042C00AAA6F3 /* DetailViewController.swift */,
 				3A4934CF2C257C8800D2F5AC /* ChatViewController.swift */,
-				3AD32E042C46848E00EA32BC /* ACameraViewController.swift */,
 				3AAC4E432CAE4737004963A7 /* VoiceViewController.swift */,
-				3AC052242CB5942B00279689 /* CamDetailViewController.swift */,
 			);
 			path = BoxTableViewController;
 			sourceTree = "<group>";
@@ -365,11 +362,10 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				3AC052252CB5942B00279689 /* CamDetailViewController.swift in Sources */,
-				3AD32E052C46848E00EA32BC /* ACameraViewController.swift in Sources */,
 				3A64C2C82BC3D9F000CD31B4 /* AppDelegate.swift in Sources */,
 				3AAC4E442CAE4737004963A7 /* VoiceViewController.swift in Sources */,
 				3A1B952D2E65484000795C52 /* MMCA0901.mlmodel in Sources */,
+				3AE584CE2EE95978004BF1FF /* ACameraViewController.swift in Sources */,
 				3ABF59992E67E72D00BED7DC /* ImageClassifier.mlmodel in Sources */,
 				3A448E002BC3E2DC001E7731 /* InfoViewController.swift in Sources */,
 				3A448E022BC3E40A001E7731 /* SearchViewController.swift in Sources */,
